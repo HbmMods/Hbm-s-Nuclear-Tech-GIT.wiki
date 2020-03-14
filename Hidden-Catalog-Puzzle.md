@@ -10,7 +10,7 @@ According to Randall, to whom are SUDO incidents reported? (1 word)
 Who made the best song in the world? (2 words)
 
 ## 3
-tba
+Dr. Newell's field as seen in 'Office Complex' (2 words)
 
 ## 4
 
