@@ -10,7 +10,7 @@ American soldiers faced the greatest odds ever, 1 in 5, of dying during this war
 What was the first functional machine ever introduced in NTM? (2 words)
 
 ## 3
-What was the first ever machine to be scrapped from NTM? (2 words)
+What was the first ever item to be added to NTM? (2 words)
 
 ## 4
 
