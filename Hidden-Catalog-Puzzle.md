@@ -9,13 +9,13 @@ There will be no hints, so don't even try it.
 
 These questions will only work for versions _after_ X3461.
 
-There will be an additional component to this, more on that later.
+You'll need the bobmazon level 6 achievement to order anything.
 
 ## 1
 A collective, not known by many, not known for much, but creating the nodding horse of metal.
 
 ## 2
-Two of them exist, though they are rather shy. You may only see with the luck of three dice.
+Two of them exist, though they are rather shy. You may only see them with the luck of three die.
 
 ## 3
 A blind passenger on board the ship headed towards the behemoth of regolith.
