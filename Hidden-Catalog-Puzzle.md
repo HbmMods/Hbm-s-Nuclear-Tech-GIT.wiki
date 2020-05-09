@@ -5,7 +5,7 @@ In order to obtain a hidden catalog, you have to do a few things:
 
 There will be answers with more characters than signs allow, just type out as many as possible.
 
-There will be no hints, so don't even try it.
+**There will be no hints, so don't even try it.**
 
 These questions will only work for versions _after_ X3461.
 
