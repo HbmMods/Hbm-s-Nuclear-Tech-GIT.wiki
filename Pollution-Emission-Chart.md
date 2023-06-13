@@ -3,18 +3,19 @@ Values are multiplied with a standard baseline multiplier for each type.
 * Heavy metal: 1/50 per second
 
 
-| Machine                      | Soot                             | Poison | Heavy Metal         |
-|------------------------------|----------------------------------|--------|---------------------|
-| Coker                        | 20/s                             |        |                     |
-| Flare Stack                  | 5/s                              |        |                     |
-| Refinery                     | 5/s                              |        |                     |
-| Combination Oven             | 3/s                              |        |                     |
-| Iron Furnace                 | 1/s                              |        |                     |
-| Steel Furnace                | 2/s                              |        |                     |
-| Crucible                     | 0.5/s for both stacks, if filled |        |                     |
-| Blast Furnace                | 1/s normally, 3/s with extension |        |                     |
-| Firebox                      | 3/s                              |        |                     |
-| Fluid Heater                 | 0.5/mB/s                         |        | 0.5/mb/s, if leaded |
-| Combustion Generator         | 1/s                              |        |                     |
-| Industrial Combustion Engine | 0.5/mB/s                         |        | 0.5/mb/s, if leaded |
-| Diesel Generator             | 0.5/mB/s                         |        | 0.5/mb/s, if leaded |
+| Machine                      | Soot                             | Poison | Heavy Metal                |
+|------------------------------|----------------------------------|--------|----------------------------|
+| Coker                        | 20/s                             |        |                            |
+| Flare Stack                  | 5/s                              |        | 5/s, if leaded             |
+| Refinery                     | 5/s, 70/s if on fire             |        |                            |
+| 256k Tank                    | 50/s if on fire                  |        | 50/s if on fire and leaded |
+| Combination Oven             | 3/s                              |        |                            |
+| Iron Furnace                 | 1/s                              |        |                            |
+| Steel Furnace                | 2/s                              |        |                            |
+| Crucible                     | 0.5/s for both stacks, if filled |        |                            |
+| Blast Furnace                | 1/s normally, 3/s with extension |        |                            |
+| Firebox                      | 3/s                              |        |                            |
+| Fluid Heater                 | 0.5/mB/s                         |        | 0.5/mb/s, if leaded        |
+| Combustion Generator         | 1/s                              |        |                            |
+| Industrial Combustion Engine | 0.5/mB/s                         |        | 0.5/mb/s, if leaded        |
+| Diesel Generator             | 0.5/mB/s                         |        | 0.5/mb/s, if leaded        |
