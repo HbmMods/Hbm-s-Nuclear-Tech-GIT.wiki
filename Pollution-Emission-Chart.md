@@ -15,7 +15,10 @@ Values are multiplied with a standard baseline multiplier for each type.
 | Crucible                     | 0.5/s for both stacks, if filled |        |                            |
 | Blast Furnace                | 1/s normally, 3/s with extension |        |                            |
 | Firebox                      | 3/s                              |        |                            |
-| Fluid Heater                 | 0.5/mB/s                         |        | 0.5/mb/s, if leaded        |
+| Fluid Heater                 | 0.025/mB                         |        | 0.025/mb, if leaded        |
 | Combustion Generator         | 1/s                              |        |                            |
-| Industrial Combustion Engine | 0.5/mB/s                         |        | 0.5/mb/s, if leaded        |
-| Diesel Generator             | 0.5/mB/s                         |        | 0.5/mb/s, if leaded        |
+| Industrial Combustion Engine | 0.025/mB                         |        | 0.025/mb, if leaded        |
+| Diesel Generator             | 0.025/mB                         |        | 0.025/mb, if leaded        |
+| Oil Heater                   | 1/s                              |        |                            |
+| Gas Turbine                  | 0.25/mB                          |        |                            |
+| Turbofan                     | 0.05/mB                          |        |                            |
