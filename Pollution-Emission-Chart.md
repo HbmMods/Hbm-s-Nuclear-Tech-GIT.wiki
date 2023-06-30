@@ -10,7 +10,7 @@ Values are multiplied with a standard baseline multiplier for each type.
 | Refinery                     | 5/s, 70/s if on fire             |        |                            |                            |
 | 256k Tank                    | 50/s if on fire                  |        | 50/s if on fire and leaded |                            |
 | Combination Oven             | 3/s                              |        |                            | x                          |
-| Iron Furnace                 | 1/s                              |        |                            | sending NYI                |
+| Iron Furnace                 | 1/s                              |        |                            |                            |
 | Steel Furnace                | 2/s                              |        |                            |                            |
 | Crucible                     | 0.5/s for both stacks, if filled |        |                            |                            |
 | Blast Furnace                | 1/s normally, 3/s with extension |        |                            | x                          |
