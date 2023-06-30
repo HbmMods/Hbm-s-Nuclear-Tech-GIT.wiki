@@ -17,8 +17,8 @@ Values are multiplied with a standard baseline multiplier for each type.
 | Firebox                      | 3/s                              |        |                            | x                          |
 | Fluid Heater                 | 0.025/mB                         |        | 0.025/mb, if leaded        | x                          |
 | Combustion Generator         | 1/s                              |        |                            | x                          |
-| Industrial Combustion Engine | 0.025/mB                         |        | 0.025/mb, if leaded        |                            |
-| Diesel Generator             | 0.025/mB                         |        | 0.025/mb, if leaded        |                            |
+| Industrial Combustion Engine | 0.025/mB                         |        | 0.025/mb, if leaded        | x                          |
+| Diesel Generator             | 0.025/mB                         |        | 0.025/mb, if leaded        | x                          |
 | Oil Heater                   | 1/s                              |        |                            | x                          |
-| Gas Turbine                  | 0.25/mB                          |        |                            |                            |
-| Turbofan                     | 0.05/mB                          |        |                            |                            |
+| Gas Turbine                  | 0.25/mB                          |        |                            | x                          |
+| Turbofan                     | 0.05/mB                          |        |                            | x                          |
