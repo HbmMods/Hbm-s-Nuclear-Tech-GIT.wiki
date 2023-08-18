@@ -137,3 +137,7 @@ FRAC_VLIGHT --> KEROSENE
 FRAC_VLIGHT --> REFORMGAS
 end
 ```
+
+...and as a neatly formatted DOT graph:
+
+![grafik](https://github.com/HbmMods/Hbm-s-Nuclear-Tech-GIT/assets/16674258/25d52b09-d5a2-4787-8892-8eb2c7c21966)
